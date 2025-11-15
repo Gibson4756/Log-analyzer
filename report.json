@@ -1,0 +1,10 @@
+{
+  "summary": {
+    "total_entries": 0,
+    "unique_ips": 0,
+    "security_events": 0
+  },
+  "top_ips": {},
+  "top_status_codes": {},
+  "security_events": []
+}
